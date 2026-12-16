@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wawitasropainfantil.netlify.app/sitemap.xml

@@ -1,0 +1,170 @@
+/* =========================================================
+   WAWITAS MODA INFANTIL - ULTRA-CRISP READABLE DESIGN SYSTEM
+   ========================================================= */
+
+:root {
+  --wuits-celeste: #3EB9E6;
+  --wuits-celeste-light: #EBF7FC;
+  --wuits-amarillo: #FED13B;
+  --wuits-amarillo-light: #FFFBE8;
+  --wuits-coral: #F15A5A;
+  --wuits-coral-light: #FEEFEF;
+  --wuits-fucsia: #E344A5;
+  --wuits-fucsia-light: #FCEDF6;
+  --wuits-verde: #8EC339;
+  --wuits-verde-light: #F2F9E9;
+  --wuits-marino: #0F172A;
+  --wuits-bg: #F8FAFC;
+}
+
+body {
+  font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--wuits-bg);
+  color: #0F172A;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glassmorphism */
+.glass-header {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Soft shadows */
+.shadow-wuits-card {
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+}
+.shadow-wuits-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.shadow-wuits-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px -8px rgba(62, 185, 230, 0.22), 0 6px 12px -4px rgba(15, 23, 42, 0.06);
+}
+
+/* Brand Button Styles */
+.btn-wuits-primary {
+  background: linear-gradient(135deg, #3EB9E6 0%, #2BA7D5 100%);
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  box-shadow: 0 4px 14px rgba(62, 185, 230, 0.35);
+  transition: all 0.2s ease;
+}
+.btn-wuits-primary:hover {
+  background: linear-gradient(135deg, #2BA7D5 0%, #1E95C2 100%);
+  box-shadow: 0 6px 20px rgba(62, 185, 230, 0.45);
+  transform: translateY(-1px);
+}
+
+.btn-wuits-whatsapp {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+  transition: all 0.2s ease;
+}
+.btn-wuits-whatsapp:hover {
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+  transform: translateY(-1px);
+}
+
+.btn-wuits-coral {
+  background: linear-gradient(135deg, #F15A5A 0%, #E04343 100%);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(241, 90, 90, 0.35);
+  transition: all 0.2s ease;
+}
+.btn-wuits-coral:hover {
+  box-shadow: 0 6px 20px rgba(241, 90, 90, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Animations */
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.animate-float {
+  animation: floatY 3.5s ease-in-out infinite;
+}
+
+@keyframes pulseBorder {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+}
+.pulse-whatsapp {
+  animation: pulseBorder 2s infinite;
+}
+
+/* Badges */
+.badge-pill {
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Modals */
+.modal-enter {
+  animation: modalScale 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes modalScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.drawer-slide-in {
+  animation: slideDrawer 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes slideDrawer {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+/* Counter Inputs */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
