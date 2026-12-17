@@ -15,12 +15,13 @@ const FirebaseService = {
       } catch (e) {}
     }
     return window.FIREBASE_CONFIG || {
-      apiKey: "",
-      authDomain: "",
-      projectId: "",
-      storageBucket: "",
-      messagingSenderId: "",
-      appId: ""
+      apiKey: "AIzaSyD5oulXCYyq8URN-BR38Vlf6P4WyZvD5FY",
+      authDomain: "wawitas-moda-infantil.firebaseapp.com",
+      projectId: "wawitas-moda-infantil",
+      storageBucket: "wawitas-moda-infantil.firebasestorage.app",
+      messagingSenderId: "431319788984",
+      appId: "1:431319788984:web:12a633b78e4155937bb34d",
+      measurementId: "G-NPR1248VLN"
     };
   },
 
